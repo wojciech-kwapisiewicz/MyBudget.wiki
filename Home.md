@@ -5,4 +5,7 @@ This application aims in helping managing personal budget. Nowadays, when everyo
 Apart from being functional, it is playground for me to keep up with WPF and learn PRISM in practice. Also I learned how to build multilingual application in WPF. I hope to implement EF Model First approach for persisting data.
 
 Tech stack used:
-WPF + Prism, Unity DI Container, Xml storage of data, EF Model First (in future)
+WPF + Prism, 
+Unity DI Container, 
+Xml storage of data, 
+EF Model First (in future)
