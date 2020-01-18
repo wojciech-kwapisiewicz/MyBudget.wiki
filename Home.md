@@ -9,3 +9,6 @@ WPF + Prism,
 Unity DI Container, 
 Xml storage of data, 
 EF Model First (in future)
+
+
+On top of that, CI/CD online service is configured to generate automated artifacts on https://app.circleci.com/github/kwapisiewicz/MyBudget/pipelines
