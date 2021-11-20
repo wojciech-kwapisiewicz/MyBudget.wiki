@@ -9,6 +9,7 @@ Apart from being functional, it is a playground for me to:
 - learn WPF PRISM in practice
 - learn how to build multilingual applications in WPF
 - experiment with architecture and technologies
+- learn how to efficiently use Git
 
 In the future I hope to implement EF Model First approach for persisting data and/or integrate it with Azure Cloud.
 
