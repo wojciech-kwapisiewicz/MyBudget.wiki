@@ -14,7 +14,7 @@ In the future I hope to implement EF Model First approach for persisting data an
 
 Also, it shows my style of software development in areas of:
 - Work tracking & backlog management
-- Requirements management (TBD)
+- Analysis and requirements management (TBD)
 - Architecture (modular approach using DI/IoC & loose coupling)
 - Coding (Style)
 - Testing (TDD)
