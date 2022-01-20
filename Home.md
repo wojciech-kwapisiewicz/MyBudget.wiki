@@ -4,6 +4,8 @@ This application aims in helping managing a personal budget. Nowadays, when ever
 
 And it keeps evolving in iterative agile way since I use it as a customer myself :)
 
+![](https://github.com/kwapisiewicz/MyBudget/blob/master/Piggy_Screenshot_20220120_212318.png)
+
 Apart from being functional, it is a playground for me to:
 - keep practising my WPF skills 
 - learn WPF PRISM in practice
