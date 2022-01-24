@@ -2,7 +2,7 @@ Welcome to the Piggy (MyBudget) wiki!
 
 This application aims in helping managing a personal budget. Nowadays, when everyone have multiple accounts, tracking spending is becoming difficult. The application provides an ability to load operations in various formats (with possibility to easily add support for more formats in the future), apply an automatic categorization and display a summary report for each category for chosen period of time. The application is available in 2 languages (English and Polish).
 
-And it keeps evolving in iterative agile way since I use it as a customer myself :)
+And it keeps evolving in an iterative agile way since I use it as a customer myself :)
 
 ![](https://github.com/kwapisiewicz/MyBudget/blob/master/Piggy_Screenshot_20220120_212318.png)
 
