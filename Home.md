@@ -30,6 +30,7 @@ Tech stack used:
 - Various libraries for dealing with XML/JSON/XLSX data format files
 - EF Model First (in future)
 
-CI/CD online service is configured to generate automated artefacts on https://app.circleci.com/pipelines/github/kwapisiewicz/MyBudget
+CI/CD online service is configured to generate automated artefacts on 
+https://app.circleci.com/pipelines/github/wojciech-kwapisiewicz/MyBudget
 
 CI/CD results are also visible during Pull requests.
