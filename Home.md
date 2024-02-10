@@ -24,9 +24,9 @@ Also, it shows my style of software development in areas of:
 - DevOps (CI/CD)
 
 Tech stack used:
-- WPF + Prism, 
-- Unity DI Container, 
-- Xml storage of data, 
+- WPF + Prism (v5 is no longer supported by MS but still works so no need for now to migrate to v6 which has non-free licence), 
+- Unity DI Container
+- Xml storage of data 
 - Various libraries for dealing with XML/JSON/XLSX data format files
 - EF Model First (in future)
 
