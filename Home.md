@@ -24,11 +24,13 @@ Also, it shows my style of software development in areas of:
 - DevOps (CI/CD)
 
 Tech stack used:
-- WPF + Prism (v5 is no longer supported by MS but still works so no need for now to migrate to v6 which has non-free licence), 
+- WPF + Prism (v5 is the last free licence, v6 is externally supported with only free Community version) + Service Locator (v1.2 - dependency of Prism Composition  
 - Unity DI Container (v3.5 as Prism v5 do not support newer)
+- WPFToolkit (v2.2.1, potentially can be upgraded to v3.8.2 - last free version)
 - Xml storage of data 
-- Various libraries for dealing with XML/JSON/XLSX data format files
 - EF Model First (in future)
+- Various libraries for dealing with XML/JSON/XLSX data format files
+EPPlus for XLSX (v4.5.3.2 - last free version)
 
 CI/CD online service is configured to generate automated artefacts on 
 https://app.circleci.com/pipelines/github/wojciech-kwapisiewicz/MyBudget
