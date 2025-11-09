@@ -29,7 +29,7 @@ Tech stack used (I generally prefer completely free versions over community vers
 - WPFToolkit (v2.2.1, potentially can be upgraded to v3.8.2 - last free version)
 - Xml storage of data 
 - EF Model First (in future)
-- Various libraries for dealing with XML/JSON/XLSX data format files
+- Various libraries for dealing with XML/JSON/XLSX data format files such as 
 EPPlus for XLSX (v4.5.3.2 - last free version)
 
 CI/CD online service is configured to generate automated artefacts on 
