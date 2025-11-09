@@ -24,7 +24,7 @@ Also, it shows my style of software development in areas of:
 - DevOps (CI/CD)
 
 Tech stack used (I generally prefer completely free versions over community versions):
-- WPF + Prism (v5 - last free version) + Service Locator (v1.2 - dependency of Prism Composition  
+- WPF + Prism (v5 - last free version) + Service Locator (v1.2 - dependency of Prism Composition)
 - Unity DI Container (v3.5 as Prism v5 do not support newer)
 - WPFToolkit (v2.2.1, potentially can be upgraded to v3.8.2 - last free version)
 - Xml storage of data 
